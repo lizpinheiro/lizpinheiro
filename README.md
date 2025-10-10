@@ -30,13 +30,6 @@
 
 ---
 
-## 📊 GitHub Stats
-
-![Lizandra's GitHub Stats](https://github-readme-stats.vercel.app/api?username=lizandrapinheiro&show_icons=true&theme=dracula)  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=lizandrapinheiro&layout=compact&theme=dracula)
-
----
-
 ## 📫 Contato
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/lizandra-pinheiro-6b72b2255)  
