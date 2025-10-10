@@ -3,7 +3,6 @@
 🎓 Estudante de **Engenharia de Software** – UFC Quixadá  
 💻 Experiência com **C**, **Java**, **Go**, **HTML**, **CSS** e **PHP**  
 📊 Interesse em **Business Intelligence**, **UX/UI** e **desenvolvimento web**  
-🚀 Apaixonada por tecnologia e projetos com impacto social
 
 ---
 
