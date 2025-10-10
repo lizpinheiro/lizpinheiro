@@ -1,0 +1,66 @@
+[1mdiff --git a/README.md b/README.md[m
+[1mindex 1ecb9ba..672dc46 100644[m
+[1m--- a/README.md[m
+[1m+++ b/README.md[m
+[36m@@ -1,16 +1,44 @@[m
+[31m-## Hi there 👋[m
+[31m-[m
+[31m-<!--[m
+[31m-**lizpinheiro/lizpinheiro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.[m
+[31m-[m
+[31m-Here are some ideas to get you started:[m
+[31m-[m
+[31m-- 🔭 I’m currently working on ...[m
+[31m-- 🌱 I’m currently learning ...[m
+[31m-- 👯 I’m looking to collaborate on ...[m
+[31m-- 🤔 I’m looking for help with ...[m
+[31m-- 💬 Ask me about ...[m
+[31m-- 📫 How to reach me: ...[m
+[31m-- 😄 Pronouns: ...[m
+[31m-- ⚡ Fun fact: ...[m
+[31m--->[m
+[32m+[m[32m# Oi! Eu sou a Lizandra Pinheiro 👋[m
+[32m+[m
+[32m+[m[32m🎓 Estudante de **Engenharia de Software** – UFC Quixadá[m[41m  [m
+[32m+[m[32m💻 Experiência com **C**, **Java**, **Go**, **HTML**, **CSS** e **PHP**[m[41m  [m
+[32m+[m[32m📊 Interesse em **Business Intelligence**, **UX/UI** e **desenvolvimento web**[m[41m  [m
+[32m+[m[32m🚀 Apaixonada por tecnologia e projetos com impacto social[m
+[32m+[m
+[32m+[m[32m---[m
+[32m+[m
+[32m+[m[32m## 🛠️ Tech Stack[m
+[32m+[m
+[32m+[m[32m![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)[m
+[32m+[m[32m![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)[m
+[32m+[m[32m![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)[m
+[32m+[m[32m![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)[m
+[32m+[m[32m![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)[m
+[32m+[m[32m![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)[m
+[32m+[m[32m![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)[m
+[32m+[m[32m![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)[m
+[32m+[m[32m![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)[m
+[32m+[m[32m![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)[m
+[32m+[m[32m![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)[m
+[32m+[m
+[32m+[m[32m---[m
+[32m+[m
+[32m+[m[32m## 📚 Formação[m
+[32m+[m
+[32m+[m[32m- 🎓 Engenharia de Software – UFC Quixadá *(em andamento)*[m[41m  [m
+[32m+[m[32m- 💻 Técnico em Informática – EEEP José Augusto Torres *(2023)*[m
+[32m+[m
+[32m+[m[32m---[m
+[32m+[m
+[32m+[m[32m## 📊 GitHub Stats[m
+[32m+[m
+[32m+[m[32m![Lizandra's GitHub Stats](https://github-readme-stats.vercel.app/api?username=lizandrapinheiro&show_icons=true&theme=dracula)[m[41m  [m
+[32m+[m[32m![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=lizandrapinheiro&layout=compact&theme=dracula)[m
+[32m+[m
+[32m+[m[32m---[m
+[32m+[m
+[32m+[m[32m## 📫 Contato[m
+[32m+[m
+[32m+[m[32m[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/lizandra-pinheiro-6b72b2255)[m[41m  [m
+[32m+[m[32m[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lizandrapinheiro)[m[41m  [m
+[32m+[m[32m[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](lizandrapinheiro74@gmail.com)[m
+\ No newline at end of file[m
